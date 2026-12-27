@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OsmoBridge</string>
+    <string name="a11y_label">OsmoBridge Gimbal Control</string>
+    <string name="a11y_desc">Maps DJI Osmo Mobile 8 handle controls (Shutter, Switch, Side Wheel) to the native camera app.</string>
+</resources>

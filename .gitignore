@@ -1,0 +1,12 @@
+# Build artifacts
+build/
+*.apk
+*.idsig
+
+# Local debug signing key (generated on first run by build_apk.sh)
+debug.keystore
+
+# OS & editor files
+.DS_Store
+.idea/
+*.iml
